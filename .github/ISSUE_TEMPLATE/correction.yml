@@ -12,7 +12,7 @@ body:
     attributes:
       label: Page URL
       description: The page with the problem.
-      placeholder: https://wangyubo.github.io/gta6-game-guide/guides/...
+      placeholder: https://muguangling.com/gta6-game-guide/guides/...
     validations:
       required: true
   - type: textarea

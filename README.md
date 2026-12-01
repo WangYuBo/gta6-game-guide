@@ -2,7 +2,7 @@
 
 An independent, spoiler-conscious **GTA 6** player guide for PS5 and Xbox Series X|S players. Written in English for an international audience.
 
-**Live site:** https://wangyubo.github.io/gta6-game-guide/
+**Live site:** https://muguangling.com/gta6-game-guide/
 
 The game launched on November 19, 2026. This site focuses on post-launch questions: the first hours, early money, the map, controls, editions, and the PC situation — without fake leaks, scraped assets, or story spoilers.
 
