@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Leonida Field Guide">
+  <defs>
+    <linearGradient id="g" x1="8" y1="8" x2="56" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff2e88"/>
+      <stop offset="0.52" stop-color="#ff8a5c"/>
+      <stop offset="1" stop-color="#3fe0e6"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="#0b0b14"/>
+  <rect x="2" y="2" width="60" height="60" rx="15" fill="none" stroke="url(#g)" stroke-width="3"/>
+  <circle cx="46" cy="18" r="5.5" fill="#ffc857"/>
+  <path d="M30 50V31" stroke="url(#g)" stroke-width="3.4" stroke-linecap="round"/>
+  <path d="M30 33c-6-6.5-13-7.5-19-4 6.5.2 11 2 15 6M30 33c6-6.5 13-7.5 19-4-6.5.2-11 2-15 6M30 30c-2.5-7 0-13 6-16-2.5 5-3.6 9.6-2.5 14.5M30 32c-1-7-5-11-11-12.5 3.8 3.8 6 7.6 7 12.4" fill="none" stroke="url(#g)" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M22 50h16" stroke="url(#g)" stroke-width="3.4" stroke-linecap="round"/>
+</svg>

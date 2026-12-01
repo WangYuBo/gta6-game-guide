@@ -1,0 +1,38 @@
+name: Guide correction
+description: Report a factual error, outdated tip, or broken link
+title: "[Correction]: "
+labels: ["correction"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for helping keep the guide accurate. Please include enough detail for us to verify the fix.
+  - type: input
+    id: page
+    attributes:
+      label: Page URL
+      description: The page with the problem.
+      placeholder: https://wangyubo.github.io/gta6-game-guide/guides/...
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's wrong?
+      description: Quote the incorrect text or describe the broken behavior.
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: Suggested correction
+      description: What should it say instead?
+    validations:
+      required: false
+  - type: textarea
+    id: source
+    attributes:
+      label: Source or evidence
+      description: A link, screenshot description, or in-game detail that supports the correction.
+    validations:
+      required: false

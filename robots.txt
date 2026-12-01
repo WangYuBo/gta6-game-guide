@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://wangyubo.github.io/gta6-game-guide/sitemap.xml
