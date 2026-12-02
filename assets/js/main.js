@@ -47,6 +47,32 @@
     });
   }
 
+  var moneyCheck = document.querySelector("[data-money-check]");
+  if (moneyCheck) {
+    var openedMoneyCheck = false;
+    var recordedOpening = false;
+    var recordMoneyCheck = function () {
+      if (openedMoneyCheck && !recordedOpening && typeof window.umami?.track === "function") {
+        recordedOpening = true;
+        window.umami.track("chapter-money-check-opened");
+      }
+    };
+
+    moneyCheck.querySelectorAll("details").forEach(function (option) {
+      option.addEventListener("toggle", function () {
+        if (option.open) {
+          openedMoneyCheck = true;
+          recordMoneyCheck();
+        }
+      });
+    });
+
+    var analyticsScript = document.querySelector('script[data-website-id]');
+    if (analyticsScript) {
+      analyticsScript.addEventListener("load", recordMoneyCheck);
+    }
+  }
+
   var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
   var revealItems = document.querySelectorAll("[data-reveal]");
 

@@ -13,7 +13,7 @@ The game launched on November 19, 2026. This site focuses on post-launch questio
 | `index.html` | Home: quick-start paths and the full guide index |
 | `guides/index.html` | Guide library |
 | `guides/beginners-guide.html` | 12 spoiler-free tips for the first hours |
-| `guides/money-guide.html` | Verified Chapter 1 money methods |
+| `guides/money-guide.html` | Early money routes and an interactive Chapter 1 carryover check |
 | `guides/leonida-map.html` | All six regions of Leonida |
 | `guides/editions-platforms.html` | Standard vs. Ultimate, platforms, PC status |
 | `guides/controls-settings.html` | Inputs and settings worth changing early |
@@ -38,22 +38,36 @@ No build step, no framework, no dependencies.
 
 ```bash
 cd gta6-game-guide
-python3 -m http.server 8000
+python3 -m http.server 8000 --bind 127.0.0.1
 ```
 
 Then open <http://localhost:8000>. There is no compile or install step.
 
 ## Deploy
 
-The site is served from `main` / root. To publish changes:
+The site is served from `main` / root. Stage only the files you want to publish. Research notes kept in the working copy should stay out of the public site.
 
 ```bash
-git add .
+git status --short
+git add -p
+git diff --cached --stat
 git commit -m "Update guides"
 git push
 ```
 
-GitHub Pages rebuilds automatically. No Actions workflow is required.
+GitHub Pages rebuilds automatically. Stage any new public files by name. No Actions workflow is required.
+
+## Chapter 1 money check pilot
+
+The money guide uses native disclosure controls, so readers can use the check even with JavaScript disabled. The pilot starts on December 1, 2026. The owner confirmed there was no historical Search Console data and submitted the project sitemap. Record incoming observations from this starting point.
+
+1. The owner checked [Google Search Console](https://search.google.com/search-console) and found no historical data. Use the URL-prefix property `https://muguangling.com/gta6-game-guide/` to review incoming queries, clicks, impressions, and indexing.
+2. The owner submitted [the project sitemap](https://muguangling.com/gta6-game-guide/sitemap.xml). After publishing, the URL Inspection tool can check the updated [money guide](https://muguangling.com/gta6-game-guide/guides/money-guide.html) and request indexing.
+3. [Umami Cloud](https://cloud.umami.is/) is configured on the money guide for `muguangling.com`. It records pageviews and one `chapter-money-check-opened` event per page load after an answer is opened. The event contains no answer text or selection. Search parameters and URL fragments are excluded, and the tracker respects the browser's Do Not Track preference. Local previews are excluded by the domain setting. Check the dashboard after publication and exclude deployment checks when reviewing real visitor activity.
+4. At 14 days, compare indexing and relevant search impressions against the baseline. At 30 days, review relevant clicks and money check usage. Around 30 relevant search clicks can justify a clearly priced $7 interest test. Use about five explicit price acceptances as the signal to prepare a sample and talk to players.
+5. At 60 days, look for about 15 distinct people who accepted the price and three of five target players who can name a step the original route sample saves them. Only then consider selling it. If it launches, use three completed, unrefunded orders within 30 days as a signal to keep testing.
+
+The pilot starts at $0. Cap initial spending at $30, development at eight hours, and maintenance at one hour per week.
 
 ## Editorial rules
 

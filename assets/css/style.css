@@ -1093,6 +1093,62 @@ textarea {
   font-size: 0.94rem;
 }
 
+.money-check {
+  margin: 1.8rem 0 2.1rem;
+  scroll-margin-top: calc(var(--header-h) + 1rem);
+  padding: clamp(1rem, 3vw, 1.5rem);
+  border: 1px solid var(--line-strong);
+  border-top: 3px solid var(--cyan);
+  border-radius: 12px;
+  background: var(--surface);
+}
+
+.money-check h2 {
+  margin-top: 0;
+}
+
+.money-check-options {
+  border-top: 1px solid var(--line-strong);
+  border-bottom: 1px solid var(--line-strong);
+}
+
+.money-check-options details + details {
+  border-top: 1px solid var(--line);
+}
+
+.money-check-options summary {
+  padding: 0.75rem 0.2rem;
+  color: var(--text);
+  cursor: pointer;
+  font-family: var(--font-head);
+  font-weight: 600;
+}
+
+.money-check-options summary::marker {
+  color: var(--cyan);
+}
+
+.money-check-options summary:hover,
+.money-check-options details[open] summary {
+  color: var(--cyan);
+}
+
+.money-check-options details p {
+  margin: 0 0 0.9rem;
+  padding-left: 1.15rem;
+  font-size: 0.96rem;
+}
+
+.money-check .money-check-note {
+  margin: 0.9rem 0 0;
+  color: var(--muted);
+  font-size: 0.82rem;
+}
+
+#chapter-money-sources {
+  scroll-margin-top: calc(var(--header-h) + 20px);
+}
+
 .sources {
   margin-top: 2.6rem;
   padding-top: 1.4rem;
