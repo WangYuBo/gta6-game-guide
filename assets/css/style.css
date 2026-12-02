@@ -1149,6 +1149,259 @@ textarea {
   scroll-margin-top: calc(var(--header-h) + 20px);
 }
 
+.home-help .hero {
+  min-height: auto;
+  padding: 3.5rem 0;
+}
+
+.home-help .hero h1 {
+  max-width: 780px;
+  font-size: clamp(2.6rem, 6.5vw, 5.4rem);
+}
+
+.intent-links {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.intent-links a {
+  padding: 1.1rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+  background: rgba(11, 11, 20, 0.92);
+  text-decoration: none;
+}
+
+.intent-links strong,
+.intent-links span {
+  display: block;
+}
+
+.intent-links strong {
+  color: var(--cyan);
+  font-family: var(--font-head);
+  font-size: 1.12rem;
+}
+
+.intent-links span {
+  margin-top: 0.3rem;
+  color: var(--text-soft);
+  font-size: 0.86rem;
+}
+
+.help-directory {
+  padding-top: 0;
+}
+
+.help-page .article-hero {
+  padding-block: 2rem;
+}
+
+.help-page .article-layout {
+  padding-top: 1.5rem;
+}
+
+.help-list {
+  display: grid;
+  gap: 1rem;
+}
+
+.help-link {
+  display: block;
+  padding: 1.5rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 12px;
+  background: var(--surface);
+  text-decoration: none;
+}
+
+.help-link:hover,
+.intent-links a:hover {
+  border-color: var(--cyan);
+}
+
+.help-link > span {
+  color: var(--cyan);
+  font-size: 0.86rem;
+}
+
+.help-link h2 {
+  margin: 0.35rem 0 0.6rem;
+  font-family: var(--font-head);
+  font-size: clamp(1.2rem, 3vw, 1.7rem);
+}
+
+.help-link p {
+  margin: 0 0 0.5rem;
+  color: var(--text-soft);
+}
+
+.help-link small,
+.help-note {
+  color: var(--muted);
+  font-size: 0.84rem;
+}
+
+.help-secondary {
+  margin-top: 2rem;
+}
+
+.help-secondary a {
+  color: var(--pink-bright);
+}
+
+.help-secondary h2 {
+  scroll-margin-top: calc(var(--header-h) + 1rem);
+}
+
+.evidence-note {
+  padding: 1.15rem;
+  border-left: 3px solid var(--gold);
+  background: var(--surface);
+}
+
+.evidence-note strong {
+  color: var(--gold);
+}
+
+.evidence-note p,
+.help-tools p {
+  margin: 0.6rem 0 0;
+}
+
+.help-tools {
+  margin: 1.3rem 0;
+}
+
+.help-steps > li {
+  margin-bottom: 2rem;
+  padding-left: 0.4rem;
+}
+
+.help-steps > li::marker {
+  color: var(--cyan);
+  font-family: var(--font-head);
+  font-weight: 700;
+}
+
+.help-steps h2 {
+  margin-top: 2rem;
+  font-size: 1.35rem;
+}
+
+.help-impact {
+  padding-left: 0.8rem;
+  border-left: 2px solid var(--gold);
+  color: var(--text-soft);
+  font-size: 0.92rem;
+}
+
+.step-control {
+  display: flex;
+  align-items: center;
+  gap: 0.7rem;
+  width: fit-content;
+  min-height: 44px;
+  cursor: pointer;
+  color: var(--cyan);
+  font-size: 0.94rem;
+}
+
+.step-control input {
+  width: 1.2rem;
+  height: 1.2rem;
+  accent-color: var(--cyan);
+}
+
+.text-button {
+  min-height: 44px;
+  padding: 0.35rem 0;
+  border: 0;
+  background: none;
+  color: var(--pink-bright);
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.help-detail {
+  margin: 1rem 0;
+  padding: 0.85rem 1rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 8px;
+}
+
+.help-detail summary {
+  cursor: pointer;
+  color: var(--text);
+  font-weight: 600;
+}
+
+.help-detail p {
+  margin: 0.8rem 0 0;
+}
+
+.help-feedback {
+  margin: 2rem 0 0;
+  padding: 1rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 10px;
+}
+
+.help-feedback legend {
+  padding-inline: 0.35rem;
+  color: var(--text);
+  font-weight: 600;
+}
+
+.feedback-choices {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
+.feedback-choices button {
+  min-height: 44px;
+  padding: 0.45rem 0.8rem;
+  border: 1px solid var(--line-strong);
+  border-radius: 6px;
+  background: var(--surface-2);
+  color: var(--text);
+  cursor: pointer;
+}
+
+.feedback-choices button[aria-pressed="true"] {
+  border-color: var(--cyan);
+  color: var(--cyan);
+}
+
+.feedback-choices button:disabled {
+  cursor: default;
+}
+
+.help-feedback [role="status"] {
+  margin: 0.8rem 0 0;
+  color: var(--muted);
+  font-size: 0.84rem;
+}
+
+[data-step-control][hidden],
+[data-help-tools][hidden],
+[data-help-feedback][hidden] {
+  display: none;
+}
+
+@media (max-width: 700px) {
+  .intent-links {
+    grid-template-columns: 1fr;
+  }
+
+  .home-help .hero {
+    padding: 2.3rem 0;
+  }
+}
+
 .sources {
   margin-top: 2.6rem;
   padding-top: 1.4rem;
